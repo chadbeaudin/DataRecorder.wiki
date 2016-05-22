@@ -1,12 +1,12 @@
 
 If you haven't done so already, add the following to your maven settings.xml
 
-    '<settings>
-  <activeProfiles>
-    <!--make the profile active all the time -->
-    <activeProfile>securecentral</activeProfile>
-  </activeProfiles>
-  <profiles>
+    `<settings>
+      <activeProfiles>
+        <!--make the profile active all the time -->
+        <activeProfile>securecentral</activeProfile>
+      </activeProfiles>
+      <profiles>
     <profile>
       <id>securecentral</id>
       <!--Override the repository (and pluginRepository) "central" from the
@@ -32,3 +32,5 @@ If you haven't done so already, add the following to your maven settings.xml
     </profile>
   </profiles>
 </settings>`
+
+Or add the certificate from the maven central repo to your own JDK keystore
