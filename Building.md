@@ -31,5 +31,4 @@ If you haven't done so already, add the following to your maven settings.xml
       </pluginRepositories>
     </profile>
   </profiles>
-</settings>
-    `
+</settings>`
