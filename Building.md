@@ -1,7 +1,7 @@
 
 If you haven't done so already, add the following to your maven settings.xml
 
-`<settings>
+`    <settings>
   <activeProfiles>
     <!--make the profile active all the time -->
     <activeProfile>securecentral</activeProfile>
@@ -31,4 +31,5 @@ If you haven't done so already, add the following to your maven settings.xml
       </pluginRepositories>
     </profile>
   </profiles>
-</settings>`
+    </settings>
+`
