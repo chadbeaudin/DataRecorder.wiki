@@ -1,7 +1,7 @@
 
 If you haven't done so already, add the following to your maven settings.xml
 
-<settings>
+'<settings>
 
   <activeProfiles>
 	<!--make the profile active all the time -->
@@ -34,6 +34,6 @@ If you haven't done so already, add the following to your maven settings.xml
 		</profile>
 	</profiles>
 	
-</settings>
+</settings>'
 
 Or add the certificate from the maven central repo to your own JDK keystore
